@@ -969,6 +969,29 @@
     50%    { box-shadow:0 6px 18px rgba(0,0,0,0.55), 0 0 16px rgba(232,200,116,0.45); }
   }
   @media (prefers-reduced-motion: reduce){ .music-btn.playing{ animation:none; } }
+
+.main-site{
+  text-align:center;
+  padding:3rem 1.5rem 4rem;
+}
+.main-site-btn{
+  display:inline-block;
+  margin-top:1.2rem;
+  padding:1rem 1.8rem;
+  border:1px solid var(--gold);
+  color:var(--gold-bright);
+  font-family:'Cinzel', serif;
+  font-size:0.75rem;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  text-decoration:none;
+  transition:background .3s ease, color .3s ease;
+}
+.main-site-btn:hover,
+.main-site-btn:focus-visible{
+  background:var(--gold);
+  color:var(--black);
+}
   
 </style>
 </head>
@@ -1278,6 +1301,13 @@
   <div class="peers-grid" id="peersGrid"></div>
 </section>
 
+<div class="main-site">
+  <p class="eyebrow">Our Story Continues</p>
+  <a class="main-site-btn" href="https://vincelaurenceinove-web.github.io/Official-Website-of-Shakes-Peers/">
+    Visit Our Official Website &#8599;
+  </a>
+</div>
+  
 <footer>
   <p>Five Years of Friendship. One night of mystery. A lifetime of memories.</p>
   <p class="fine">Shakes Peers &middot; All Rights Reserved &middot; 2026</p>
